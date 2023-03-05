@@ -1,0 +1,5 @@
+## Opis
+Norbert z królestwa Samar jest jednym z dwóch synów Krzesimira. Ten młody, energiczny, a czasem nawet kłopotliwy chłopak zawsze dawał sobie radę z bójkami a z czasem z władaniem orężem. Był także wspaniałym strategiem (Zawsze w zabawach z kolegami wygrywał, co czasami się odbijało małą zemstą z ich strony), przez co sam król dostrzegał go jako godnego następcę tronu.
+
+## W grze
+Kiedy główny bohater obudził się ze swojej krótkiej śpiączki, stracił kompletnie pamięć, nie pamięta kim jest, skąd pochodzi, czemu leżał gdzieś w głębi lasu. Jedyne co widział wokół siebie to martwego konia, jego ubraniu znalazł pewien zapieczętowany list, który nie wiedział co z nim zrobić, oraz naszyjnik z błękitnym kamieniem. Po pełnym ocknięciu się postanowił wyruszyć w nieznane, próbując znaleźć odpowiedzi na wcześniejsze pytania, które sobie cały czas zadawał.
