@@ -1,6 +1,6 @@
 ## O grze
 Jest to turowa gra strategiczna z elementami rpg opowiadająca o przygodach młodego księcia Manfreda, który to musi zmierzać się z różnymi przeciwnikami 
-mrocznego lasu w czasach konfliktu między dwoma królestwami Samar i Balbadar.
+mrocznego lasu w czasach konfliktu między królestwem Samar a imperium Barlocka.
 
 ## Fabuła
 Dwóch braci Manfred i Norbert, są synami króla Krzesimira. Królestwo Samar to największe królestwo od morza północnego. Król był bardzo mądrym, rozsądnym i sprawiedliwym władcą. Dbał o rozwój całego królestwa nawet tych najuboższych części. Pomimo tego że królestwo było dla niego bardzo ważne, najważniejsi była dla niego rodzina. Księżniczkę darzył wielką miłością. Swoim synom dawał wszystko czego potrzebowali aby mogli wyrosnąć na godnych następców. Manfred miał wielkie zamiłowanie do walki. Był utalentowanym wojownikiem jak i strategiem. Norbert wykazywał ogromne umiejętności w medycynie i alchemii, potrafił przygotowywać wszelkiego rodzaju eliksiry jak i miał wiedzę na temat zjawisk magicznych które występują w ich świecie. Jego nauczycielem był stary alchemik z dworu królewskiego który służył tam całe swoje życie. Widząc talent młodego ucznia liczył że godnie go zastąpi.
